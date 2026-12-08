@@ -1,0 +1,113 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+*/
+(header "symbol" (version "1.2"))
+(symbol
+	(rect 16 16 304 176)
+	(text "MEM_WB" (rect 5 0 58 14)(font "Arial" (font_size 8)))
+	(text "inst" (rect 8 144 25 156)(font "Arial" ))
+	(port
+		(pt 0 32)
+		(input)
+		(text "CLK" (rect 0 0 23 14)(font "Arial" (font_size 8)))
+		(text "CLK" (rect 21 27 44 41)(font "Arial" (font_size 8)))
+		(line (pt 0 32)(pt 16 32))
+	)
+	(port
+		(pt 0 48)
+		(input)
+		(text "Reset" (rect 0 0 33 14)(font "Arial" (font_size 8)))
+		(text "Reset" (rect 21 43 54 57)(font "Arial" (font_size 8)))
+		(line (pt 0 48)(pt 16 48))
+	)
+	(port
+		(pt 0 64)
+		(input)
+		(text "ALUResult_in[31..0]" (rect 0 0 112 14)(font "Arial" (font_size 8)))
+		(text "ALUResult_in[31..0]" (rect 21 59 133 73)(font "Arial" (font_size 8)))
+		(line (pt 0 64)(pt 16 64)(line_width 3))
+	)
+	(port
+		(pt 0 80)
+		(input)
+		(text "MemtoReg_in[1..0]" (rect 0 0 103 14)(font "Arial" (font_size 8)))
+		(text "MemtoReg_in[1..0]" (rect 21 75 124 89)(font "Arial" (font_size 8)))
+		(line (pt 0 80)(pt 16 80)(line_width 3))
+	)
+	(port
+		(pt 0 96)
+		(input)
+		(text "RegWrite_in" (rect 0 0 68 14)(font "Arial" (font_size 8)))
+		(text "RegWrite_in" (rect 21 91 89 105)(font "Arial" (font_size 8)))
+		(line (pt 0 96)(pt 16 96))
+	)
+	(port
+		(pt 0 112)
+		(input)
+		(text "ReadData_in[31..0]" (rect 0 0 107 14)(font "Arial" (font_size 8)))
+		(text "ReadData_in[31..0]" (rect 21 107 128 121)(font "Arial" (font_size 8)))
+		(line (pt 0 112)(pt 16 112)(line_width 3))
+	)
+	(port
+		(pt 0 128)
+		(input)
+		(text "WriteReg_in[4..0]" (rect 0 0 96 14)(font "Arial" (font_size 8)))
+		(text "WriteReg_in[4..0]" (rect 21 123 117 137)(font "Arial" (font_size 8)))
+		(line (pt 0 128)(pt 16 128)(line_width 3))
+	)
+	(port
+		(pt 288 32)
+		(output)
+		(text "ALUResult_out[31..0]" (rect 0 0 120 14)(font "Arial" (font_size 8)))
+		(text "ALUResult_out[31..0]" (rect 147 27 267 41)(font "Arial" (font_size 8)))
+		(line (pt 288 32)(pt 272 32)(line_width 3))
+	)
+	(port
+		(pt 288 48)
+		(output)
+		(text "ReadData_out[31..0]" (rect 0 0 115 14)(font "Arial" (font_size 8)))
+		(text "ReadData_out[31..0]" (rect 152 43 267 57)(font "Arial" (font_size 8)))
+		(line (pt 288 48)(pt 272 48)(line_width 3))
+	)
+	(port
+		(pt 288 64)
+		(output)
+		(text "RegWrite_out" (rect 0 0 76 14)(font "Arial" (font_size 8)))
+		(text "RegWrite_out" (rect 191 59 267 73)(font "Arial" (font_size 8)))
+		(line (pt 288 64)(pt 272 64))
+	)
+	(port
+		(pt 288 80)
+		(output)
+		(text "WriteReg_out[4..0]" (rect 0 0 105 14)(font "Arial" (font_size 8)))
+		(text "WriteReg_out[4..0]" (rect 162 75 267 89)(font "Arial" (font_size 8)))
+		(line (pt 288 80)(pt 272 80)(line_width 3))
+	)
+	(port
+		(pt 288 96)
+		(output)
+		(text "MemtoReg_out[1..0]" (rect 0 0 112 14)(font "Arial" (font_size 8)))
+		(text "MemtoReg_out[1..0]" (rect 155 91 267 105)(font "Arial" (font_size 8)))
+		(line (pt 288 96)(pt 272 96)(line_width 3))
+	)
+	(drawing
+		(rectangle (rect 16 16 272 144))
+	)
+)
