@@ -1,10 +1,2 @@
-# Quartus and simulator generated files
-/db/
-/incremental_db/
-/greybox_tmp/
-/output_files/
-/simulation/
-/.remote_checkout/
-*.temp
-*.qws
-
+# Temporary lock files held by Quartus while the project is open
+*.flock

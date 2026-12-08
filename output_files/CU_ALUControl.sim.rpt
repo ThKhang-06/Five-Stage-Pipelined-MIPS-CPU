@@ -1,0 +1,271 @@
+Simulator report for CU_ALUControl
+Mon Dec 07 12:43:27 2026
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-------------------+
+; Simulator Summary ;
++------+------------+
+; Type ; Value      ;
++------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                                                               ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------+---------------+
+; Option                                                                                     ; Setting                                             ; Default Value ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------+---------------+
+; Simulation mode                                                                            ; Functional                                          ; Timing        ;
+; Start time                                                                                 ; 0 ns                                                ; 0 ns          ;
+; Simulation results format                                                                  ; VWF                                                 ;               ;
+; Vector input source                                                                        ; D:/TKLLS_PROJECT/MIPS_Pipeline/PC_StageWaveform.vwf ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On                                                  ; On            ;
+; Check outputs                                                                              ; Off                                                 ; Off           ;
+; Report simulation coverage                                                                 ; On                                                  ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On                                                  ; On            ;
+; Display missing 1-value coverage report                                                    ; On                                                  ; On            ;
+; Display missing 0-value coverage report                                                    ; On                                                  ; On            ;
+; Detect setup and hold time violations                                                      ; Off                                                 ; Off           ;
+; Detect glitches                                                                            ; Off                                                 ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off                                                 ; Off           ;
+; Generate Signal Activity File                                                              ; Off                                                 ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off                                                 ; Off           ;
+; Group bus channels in simulation results                                                   ; Off                                                 ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On                                                  ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE                                          ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off                                                 ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off                                                 ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto                                                ; Auto          ;
++--------------------------------------------------------------------------------------------+-----------------------------------------------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II 64-Bit to view the waveform report data.
+
+
++------------------+
+; Coverage Summary ;
++------+-----------+
+; Type ; Value     ;
++------+-----------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++-------------------------------------------------+
+; Complete 1/0-Value Coverage                     ;
++-----------+------------------+------------------+
+; Node Name ; Output Port Name ; Output Port Type ;
++-----------+------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++-------------------------------------------------+
+; Missing 1-Value Coverage                        ;
++-----------+------------------+------------------+
+; Node Name ; Output Port Name ; Output Port Type ;
++-----------+------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++-------------------------------------------------+
+; Missing 0-Value Coverage                        ;
++-----------+------------------+------------------+
+; Node Name ; Output Port Name ; Output Port Type ;
++-----------+------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit Simulator
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Mon Dec 07 12:43:26 2026
+Info: Command: quartus_sim --simulation_results_format=VWF CU_ALUControl -c CU_ALUControl
+Info (324025): Using vector source file "D:/TKLLS_PROJECT/MIPS_Pipeline/PC_StageWaveform.vwf"
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[31]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[30]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[29]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[28]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[27]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[26]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[25]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[24]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[23]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[22]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[21]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[20]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[19]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[18]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[17]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[16]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[15]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[14]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[13]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[12]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[11]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[10]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[9]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[8]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[7]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[6]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[5]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[4]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[3]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[2]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[1]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchAddr[0]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "BranchTaken" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "CLK" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[31]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[30]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[29]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[28]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[27]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[26]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[25]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[24]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[23]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[22]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[21]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[20]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[19]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[18]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[17]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[16]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[15]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[14]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[13]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[12]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[11]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[10]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[9]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[8]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[7]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[6]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[5]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[4]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[3]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[2]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[1]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "JumpAddr[0]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[31]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[30]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[29]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[28]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[27]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[26]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[25]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[24]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[23]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[22]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[21]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[20]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[19]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[18]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[17]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[16]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[15]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[14]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[13]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[12]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[11]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[10]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[9]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[8]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[7]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[6]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[5]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[4]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[3]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[2]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[1]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC[0]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[31]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[30]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[29]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[28]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[27]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[26]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[25]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[24]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[23]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[22]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[21]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[20]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[19]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[18]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[17]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[16]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[15]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[14]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[13]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[12]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[11]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[10]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[9]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[8]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[7]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[6]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[5]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[4]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[3]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[2]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[1]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PC_plus_4[0]" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "PCWrite" in design.
+Warning (328013): Ignored node in vector source file. Can't find corresponding node name "Reset" in design.
+Warning (328017): Wrong node type for node "Jump" in vector source file. Design node is of type Output, but signal in vector source file is of type Input.
+Error (328001): Can't simulate mismatched node types
+Error: Quartus II 64-Bit Simulator was unsuccessful. 1 error, 133 warnings
+    Error: Peak virtual memory: 4446 megabytes
+    Error: Processing ended: Mon Dec 07 12:43:27 2026
+    Error: Elapsed time: 00:00:01
+    Error: Total CPU time (on all processors): 00:00:00
+
+
